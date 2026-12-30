@@ -1,0 +1,6 @@
+{
+  "name": "প্রশ্নপত্র",
+  "description": "Extract and mix unique Bengali MCQ questions (সাধারণ, বহুপদী, অভিন্ন তথ্যভিত্তিক) strictly matched to any source PDF curriculum and export as Word (.docx/.doc).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

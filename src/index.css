@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Hind Siliguri", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Noto Sans Bengali", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #f4f6f8;
+  --color-paper: #ffffff;
+  --color-surface-subtle: #f8f9fb;
+  --color-ink: #17202b;
+  --color-ink-secondary: #4c5b6d;
+  --color-ink-muted: #6c7a89;
+  --color-line: #dce1e7;
+  --color-line-strong: #c5cdd7;
+  --color-accent: #0f5c4d;
+  --color-accent-hover: #0a463a;
+  --color-accent-soft: #e9f3f0;
+  --color-danger: #b42318;
+  --color-danger-soft: #fef3f2;
+  --color-warn: #9a6700;
+  --color-warn-soft: #fff8e6;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-canvas);
+  }
+
+  button,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+}
+
+.paper-sheet {
+  box-shadow: 0 1px 2px rgba(23, 32, 43, 0.04), 0 8px 24px rgba(23, 32, 43, 0.04);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .paper-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+    max-width: none !important;
+  }
+}
